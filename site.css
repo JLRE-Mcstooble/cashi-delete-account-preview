@@ -4099,6 +4099,20 @@
       color: #5F4BCF;
     }
   }
+  .marker\:text-primary {
+    & *::marker {
+      color: var(--primary);
+    }
+    &::marker {
+      color: var(--primary);
+    }
+    & *::-webkit-details-marker {
+      color: var(--primary);
+    }
+    &::-webkit-details-marker {
+      color: var(--primary);
+    }
+  }
   .selection\:bg-primary {
     & *::selection {
       background-color: var(--primary);
